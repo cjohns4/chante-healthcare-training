@@ -1,6 +1,6 @@
 # Chante Healthcare Training – eVitals Module
 
-> **Portfolio Sample:** A role-based healthcare training portal designed and coded by Chante' Johnson. It contains no live or proprietary state data.
+> **Portfolio Sample:** A role-based healthcare training portal designed and coded by Chante' Johnson. It contains no live patient or sensitive data.
 > [← Back to Portfolio](https://cjohns4.github.io/ChanteJohnsonSite/Projects.html)
 
 ## Overview
