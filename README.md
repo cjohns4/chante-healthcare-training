@@ -1,138 +1,46 @@
-# chante-healthcare-training
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chante Healthcare Training – eVitals Module</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #f0f4f8;
-    }
-    nav {
-      background-color: #0078D4;
-      padding: 1rem;
-      text-align: center;
-    }
-    nav a {
-      color: white;
-      margin: 0 1rem;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    section {
-      padding: 2rem;
-    }
-    .content-box {
-      background-color: white;
-      padding: 2rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-      margin-bottom: 2rem;
-    }
-    h2 {
-      color: #0078D4;
-    }
-    ul {
-      padding-left: 1.2rem;
-    }
-    ul li {
-      margin-bottom: 0.5rem;
-    }
-  </style>
-</head>
-<body>
-<nav style="background-color: #0078D4; padding: 1rem; text-align: center;">
-  <a href="Welcome.html" style="color: white; margin: 0 1rem; text-decoration: none;">Home</a>
-  <a href="System.html" style="color: white; margin: 0 1rem; text-decoration: none;">System Access</a>
-  <a href="Dashboard.html" style="color: white; margin: 0 1rem; text-decoration: none;">Dashboard</a>
-  <a href="Case.html" style="color: white; margin: 0 1rem; text-decoration: none;">Case Management</a>
-  <a href="Data.html" style="color: white; margin: 0 1rem; text-decoration: none;">Data Entry</a>
-  <a href="Communcations.html" style="color: white; margin: 0 1rem; text-decoration: none;">Communication</a>
-  <a href="Reporting.html" style="color: white; margin: 0 1rem; text-decoration: none;">Reporting</a>
-  <a href="Resources.html" style="color: white; margin: 0 1rem; text-decoration: none;">Resources</a>
-</nav>
-  </nav>
+# Chante Healthcare Training – eVitals Module
 
-  <section>
-    <div class="content-box">
-      <h2>Welcome to eVitals Training</h2>
-      <p>This site provides a comprehensive guide for medical facility users navigating Pennsylvania’s eVitals system. Each tab offers targeted support for your role—whether you're entering data, certifying cases, or managing facility workflows.</p>
-      <p>Use the navigation bar above to explore each topic. For full documentation, refer to the downloadable user manual and training slides in the Resources tab.</p>
-    </div>
+> **Portfolio Sample:** A role-based healthcare training portal designed and coded by Chante' Johnson. It contains no live or proprietary state data.
+> [← Back to Portfolio](https://cjohns4.github.io/ChanteJohnsonSite/Projects.html)
 
-    <div class="content-box">
-      <h2>System Access</h2>
-      <ul>
-        <li>Log in using your Keystone ID and security PIN</li>
-        <li>Select your facility from the dropdown if associated with multiple locations</li>
-        <li>Use the Business Partner Login for non-Commonwealth users</li>
-        <li>Access the eVitals document library for password resets and facility requests</li>
-      </ul>
-    </div>
+## Overview
 
-    <div class="content-box">
-      <h2>Dashboard Overview</h2>
-      <ul>
-        <li>View queues by case status and urgency (color-coded)</li>
-        <li>Customize preferred queues for faster access</li>
-        <li>Access system messages, reports, and user search tools</li>
-        <li>Use the navigation panel to jump between case tabs</li>
-      </ul>
-    </div>
+This is a multi-page training site for medical facility users of Pennsylvania's **eVitals** system for birth and death reporting. Each module gives role-based guidance for entering data, certifying cases and managing facility workflows. The site works on both desktop and mobile.
 
-    <div class="content-box">
-      <h2>Case Management</h2>
-      <ul>
-        <li>Create new death cases and resolve duplicates</li>
-        <li>Relinquish or transfer ownership between facilities</li>
-        <li>Request to abandon or void cases with justification</li>
-        <li>Track case status history and audit trails</li>
-      </ul>
-    </div>
+## Modules
 
-    <div class="content-box">
-      <h2>Data Entry & Certification</h2>
-      <ul>
-        <li>Enter decedent details, pronouncement, and cause of death</li>
-        <li>Use CDC validation tools and NCHS guidelines</li>
-        <li>Upload maternal or rare cause documentation</li>
-        <li>Assign and affirm certifiers and pronouncers</li>
-      </ul>
-    </div>
+| Page | What it covers |
+|---|---|
+| [Home](Welcome.html) | Course introduction and how to use the site |
+| [System Access](System.html) | Keystone ID login, security PIN, Business Partner login, facility selection |
+| [Dashboard](Dashboard.html) | Color-coded queues, preferred queues, system messages and user search |
+| [Case Management](Case.html) | Creating cases, resolving duplicates, relinquishing, abandoning or voiding, status history |
+| [Data Entry](Data.html) | Decedent details, pronouncement, cause of death, CDC/NCHS validation, document uploads |
+| [Communication](Communications.html) | Case messages, internal and external comments, Coroner/ME referrals |
+| [Reporting](Reporting.html) | Event Summary and Death Summary reports, PDF/Excel export, PHI handling |
+| [Resources](Resources.html) | Manuals, training slides, the plug-in guide, official portals and support |
 
-    <div class="content-box">
-      <h2>Communication</h2>
-      <ul>
-        <li>Send case messages to facilities, roles, or individuals</li>
-        <li>Leave internal or external comments for collaboration</li>
-        <li>Refer cases to Coroners or Medical Examiners</li>
-        <li>Track message history and recipient actions</li>
-      </ul>
-    </div>
+## Resources
 
-    <div class="content-box">
-      <h2>Reporting</h2>
-      <ul>
-        <li>Generate monthly event summaries by facility</li>
-        <li>Run death summary reports with certifier and case details</li>
-        <li>Export reports to PDF or Excel for analysis</li>
-        <li>Monitor compliance with 4-day reporting deadlines</li>
-      </ul>
-    </div>
+-  [eVitals User Manual (PDF)](evitals-medical-facilities-users-training-guide-v1.0.pdf)
+-  [Facility Administrator Training Slides (PDF)](eVitalsTraining.pdf): an instructor-led deck covering administrator roles, access approval, training verification and user registration, ending with a live demonstration of key admin tasks
+-  [PA DOH eVitals Quick Reference Sheets](https://www.pa.gov/agencies/health/healthcare-and-public-health-professionals/evitals/document-library/evitals-qrs)
+-  [eVitals Browser Plug-in Installation Guide (PDF)](https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/reporting-registries/evitals/eVitals%20Browser%20Plug-in%20Installation%20Guide.pdf)
+-  [Keystone ID & eVitals Access Setup](https://www.health.pa.gov/topics/Reporting-Registries/eVitals/Pages/Sign-Up.aspx)
+-  [TRAIN PA Course Portal](https://www.train.org/pa)
 
-    <div class="content-box">
-      <h2>Resources</h2>
-      <ul>
-        <li><a href="evitals-medical-facilities-users-training-guide-v1.0.pdf" target="_blank" style="color: #0078D4;">📄 Full User Manual (PDF)</a></li>
-        <li><a href="doh-external-facility-account-facility-admin-slides-intro-and-conclusion.pptx" target="_blank" style="color: #0078D4;">📊 Facility Admin Training Slides</a></li>
-        <li><a href="https://www.health.pa.gov/topics/Reporting-Registries/eVitals/Pages/Sign-Up.aspx" target="_blank" style="color: #0078D4;">🔗 Keystone ID & eVitals Access</a></li>
-        <li><a href="https://www.train.org/pa" target="_blank" style="color: #0078D4;">🎓 TRAIN PA Course Portal</a></li>
-      </ul>
-    </div>
-  </section>
+## Design & Build
 
-</body>
-</html>
+- **Built with:** hand-coded HTML5 and CSS3, with no frameworks
+- **Layout:** card-based modules, a shared top navigation and previous/next module buttons
+- **Responsive:** mobile layout under 768px
+- **Accessibility:** good color contrast, descriptive link text, and external links that open safely (`rel="noopener noreferrer"`)
+- **Privacy:** includes guidance on handling exported PHI. The site uses no real patient, facility or state data.
+
+## Skills Demonstrated
+
+Instructional design · Learning experience (LX) design · Role-based training · Healthcare compliance content · Front-end web development
+
+---
+
+© 2026 Chante' Johnson | Instructional Design & Learning Experience Sample
