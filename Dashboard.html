@@ -3,12 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>System Access – eVitals Training</title>
+  <title>Dashboard – eVitals Training</title>
   <style>
     body {
       margin: 0;
       font-family: Arial, sans-serif;
       background-color: #f0f4f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    .portfolio-banner {
+      background-color: #e6f0fa;
+      color: #004578;
+      text-align: center;
+      padding: 0.6rem 1rem;
+      font-size: 0.9rem;
+      border-bottom: 1px solid #c7e0f4;
+    }
+    .portfolio-banner a {
+      color: #005A9E;
+      font-weight: bold;
+      text-decoration: underline;
     }
     nav {
       background-color: #005A9E;
@@ -21,8 +36,13 @@
       text-decoration: none;
       font-weight: bold;
     }
+    nav a:hover {
+      text-decoration: underline;
+    }
     section {
       padding: 2rem;
+      max-width: 960px;
+      margin: 0 auto;
     }
     .content-box {
       background-color: white;
@@ -31,49 +51,151 @@
       box-shadow: 0 2px 6px rgba(0,0,0,0.1);
       margin-bottom: 2rem;
     }
-    h2 {
+    h2, h3 {
       color: #005A9E;
+      margin-top: 0;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.65rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 0.85rem;
+      color: white;
+      margin-right: 0.4rem;
+      min-width: 60px;
+      text-align: center;
+    }
+    .badge-red {
+      background-color: #d93025;
+    }
+    .badge-orange {
+      background-color: #e67c00;
+    }
+    .badge-green {
+      background-color: #1e8e3e;
+    }
+    .module-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      background-color: #005A9E;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .cta-btn:hover {
+      background-color: #004578;
+    }
+    .cta-btn.secondary {
+      background-color: #e6f0fa;
+      color: #005A9E;
+      border: 1px solid #005A9E;
+    }
+    .cta-btn.secondary:hover {
+      background-color: #d0e4f7;
+    }
+    footer {
+      background-color: #005A9E;
+      color: white;
+      text-align: center;
+      padding: 1.25rem;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #ffd700;
+      text-decoration: underline;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .portfolio-banner { font-size: 0.85rem; }
+      nav { padding: 0.5rem; }
+      nav a {
+        display: inline-block;
+        margin: 0.25rem 0.5rem;
+        font-size: 0.9rem;
+      }
+      section { padding: 1rem; }
+      .content-box { padding: 1.25rem; }
+      .module-nav { flex-direction: column; align-items: stretch; }
+      .cta-btn { display: block; text-align: center; }
+      footer { font-size: 0.85rem; }
     }
   </style>
 </head>
 <body>
 
-  <nav style="background-color: #005A9E; padding: 1rem; text-align: center;">
-  <a href="Welcome.html" style="color: white; margin: 0 1rem; text-decoration: none;">Home</a>
-  <a href="System.html" style="color: white; margin: 0 1rem; text-decoration: none;">System Access</a>
-  <a href="Dashboard.html" style="color: white; margin: 0 1rem; text-decoration: none;">Dashboard</a>
-  <a href="Case.html" style="color: white; margin: 0 1rem; text-decoration: none;">Case Management</a>
-  <a href="Data.html" style="color: white; margin: 0 1rem; text-decoration: none;">Data Entry</a>
-  <a href="Communications.html" style="color: white; margin: 0 1rem; text-decoration: none;">Communication</a>
-  <a href="Reporting.html" style="color: white; margin: 0 1rem; text-decoration: none;">Reporting</a>
-  <a href="Resources.html" style="color: white; margin: 0 1rem; text-decoration: none;">Resources</a>
-</nav>
+  <div class="portfolio-banner">
+    <strong>Portfolio Sample:</strong> Role-based healthcare training portal designed and coded by Chante' Johnson (contains no live or proprietary state data).
+    <a href="https://cjohns4.github.io/ChanteJohnsonSite/Projects.html">← Back to Portfolio</a>
+  </div>
+
+  <nav>
+    <a href="Welcome.html">Home</a>
+    <a href="System.html">System Access</a>
+    <a href="Dashboard.html" style="text-decoration: underline;">Dashboard</a>
+    <a href="Case.html">Case Management</a>
+    <a href="Data.html">Data Entry</a>
+    <a href="Communications.html">Communication</a>
+    <a href="Reporting.html">Reporting</a>
+    <a href="Resources.html">Resources</a>
+  </nav>
 
   <section>
     <div class="content-box">
-  <h2>📊 Dashboard Navigation</h2>
-  <p>The eVitals dashboard is your command center. It displays active death cases, system messages, and queue assignments based on your role and facility.</p>
+      <h2>📊 Dashboard Navigation</h2>
+      <p>The eVitals dashboard is your command center. It displays active death cases, system messages, and queue assignments based on your role and facility.</p>
+    </div>
 
-  <h3>🗂️ Queue Types</h3>
-  <ul>
-    <li><strong>My Queue:</strong> Cases assigned directly to you</li>
-    <li><strong>Facility Queue:</strong> All cases linked to your facility</li>
-    <li><strong>Unassigned Queue:</strong> Cases awaiting ownership</li>
-    <li><strong>Certification Required:</strong> Cases needing certifier action</li>
-  </ul>
+    <div class="content-box">
+      <h3>🗂️ Queue Types</h3>
+      <ul>
+        <li><strong>My Queue:</strong> Cases assigned directly to you</li>
+        <li><strong>Facility Queue:</strong> All cases linked to your facility</li>
+        <li><strong>Unassigned Queue:</strong> Cases awaiting ownership</li>
+        <li><strong>Certification Required:</strong> Cases needing certifier action</li>
+      </ul>
+    </div>
 
-  <h3>🎨 Color Indicators</h3>
-  <ul>
-    <li><span style="color: red;">Red:</span> Case is 25+ days old</li>
-    <li><span style="color: orange;">Orange:</span> Case is 10–24 days old</li>
-    <li><span style="color: green;">Green:</span> Case is under 10 days</li>
-  </ul>
+    <div class="content-box">
+      <h3>🎨 Color Indicators</h3>
+      <ul style="list-style: none; padding-left: 0;">
+        <li><span class="badge badge-red">Red</span> Case is 25+ days old</li>
+        <li><span class="badge badge-orange">Orange</span> Case is 10–24 days old</li>
+        <li><span class="badge badge-green">Green</span> Case is under 10 days</li>
+      </ul>
+    </div>
 
-  <h3>⚙️ Preferred Views</h3>
-  <p>Customize your dashboard to show only relevant queues. Use filters to sort by urgency, status, or assigned role. This improves efficiency and reduces missed deadlines.</p>
-</div>
+    <div class="content-box">
+      <h3>⚙️ Preferred Views</h3>
+      <p>Customize your dashboard to show only relevant queues. Use filters to sort by urgency, status, or assigned role. This improves efficiency and reduces missed deadlines.</p>
+    </div>
 
+    <div class="module-nav">
+      <a href="System.html" class="cta-btn secondary">← Previous: System Access</a>
+      <a href="Case.html" class="cta-btn">Next Module: Case Management →</a>
+    </div>
   </section>
+
+  <footer>
+    <p style="margin: 0;">© 2026 Chante' Johnson | Instructional Design &amp; Learning Experience Sample | <a href="https://cjohns4.github.io/ChanteJohnsonSite/Projects.html">Return to Main Portfolio</a></p>
+  </footer>
 
 </body>
 </html>
