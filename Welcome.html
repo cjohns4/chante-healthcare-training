@@ -3,12 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>System Access – eVitals Training</title>
+  <title>Welcome – eVitals Training</title>
   <style>
     body {
       margin: 0;
       font-family: Arial, sans-serif;
       background-color: #f0f4f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    .portfolio-banner {
+      background-color: #e6f0fa;
+      color: #004578;
+      text-align: center;
+      padding: 0.6rem 1rem;
+      font-size: 0.9rem;
+      border-bottom: 1px solid #c7e0f4;
+    }
+    .portfolio-banner a {
+      color: #005A9E;
+      font-weight: bold;
+      text-decoration: underline;
     }
     nav {
       background-color: #005A9E;
@@ -21,8 +36,13 @@
       text-decoration: none;
       font-weight: bold;
     }
+    nav a:hover {
+      text-decoration: underline;
+    }
     section {
       padding: 2rem;
+      max-width: 960px;
+      margin: 0 auto;
     }
     .content-box {
       background-color: white;
@@ -33,26 +53,79 @@
     }
     h2 {
       color: #005A9E;
+      margin-top: 0;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      background-color: #005A9E;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .cta-btn:hover {
+      background-color: #004578;
+    }
+    footer {
+      background-color: #005A9E;
+      color: white;
+      text-align: center;
+      padding: 1.25rem;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #ffd700;
+      text-decoration: underline;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .portfolio-banner { font-size: 0.85rem; }
+      nav { padding: 0.5rem; }
+      nav a {
+        display: inline-block;
+        margin: 0.25rem 0.5rem;
+        font-size: 0.9rem;
+      }
+      section { padding: 1rem; }
+      .content-box { padding: 1.25rem; }
+      .cta-btn { display: block; text-align: center; }
+      footer { font-size: 0.85rem; }
     }
   </style>
 </head>
 <body>
 
-  <nav style="background-color: #005A9E; padding: 1rem; text-align: center;">
-  <a href="Welcome.html" style="color: white; margin: 0 1rem; text-decoration: none;">Home</a>
-  <a href="System.html" style="color: white; margin: 0 1rem; text-decoration: none;">System Access</a>
-  <a href="Dashboard.html" style="color: white; margin: 0 1rem; text-decoration: none;">Dashboard</a>
-  <a href="Case.html" style="color: white; margin: 0 1rem; text-decoration: none;">Case Management</a>
-  <a href="Data.html" style="color: white; margin: 0 1rem; text-decoration: none;">Data Entry</a>
-  <a href="Communications.html" style="color: white; margin: 0 1rem; text-decoration: none;">Communication</a>
-  <a href="Reporting.html" style="color: white; margin: 0 1rem; text-decoration: none;">Reporting</a>
-  <a href="Resources.html" style="color: white; margin: 0 1rem; text-decoration: none;">Resources</a>
-</nav>
+  <div class="portfolio-banner">
+    <strong>Portfolio Sample:</strong> Role-based healthcare training portal designed and coded by Chante' Johnson (contains no live or proprietary state data).
+    <a href="https://cjohns4.github.io/ChanteJohnsonSite/Projects.html">← Back to Portfolio</a>
+  </div>
+
+  <nav>
+    <a href="Welcome.html" style="text-decoration: underline;">Home</a>
+    <a href="System.html">System Access</a>
+    <a href="Dashboard.html">Dashboard</a>
+    <a href="Case.html">Case Management</a>
+    <a href="Data.html">Data Entry</a>
+    <a href="Communications.html">Communication</a>
+    <a href="Reporting.html">Reporting</a>
+    <a href="Resources.html">Resources</a>
+  </nav>
 
   <section>
-   <div class="content-box">
+    <div class="content-box">
       <h2>Welcome to eVitals Training</h2>
       <p>This training portal provides a comprehensive, role-based guide for licensed Pennsylvania medical facility users navigating the <strong>eVitals death reporting system</strong>. Whether you're a <em>Data Entry Specialist</em>, <em>Pronouncer</em>, or <em>Certifier</em>, this site supports your workflow with technical guidance, validation logic, and system navigation tips.</p>
+      <a href="System.html" class="cta-btn">Start Training: System Access →</a>
     </div>
 
     <div class="content-box">
@@ -90,7 +163,7 @@
 
     <div class="content-box">
       <h2>Resources</h2>
-      <p>All technical documentation, job aids, and training materials are available in the <a href="Resources.html" style="color: #0078D4;">Resources tab</a>, including:</p>
+      <p>All technical documentation, job aids, and training materials are available in the <a href="Resources.html" style="color: #0078D4; font-weight: bold;">Resources tab</a>, including:</p>
       <ul>
         <li>eVitals Facility Administrator Training Manual</li>
         <li>Rare Cause of Death and Maternal Death forms</li>
@@ -100,7 +173,9 @@
     </div>
   </section>
 
-  </section>
+  <footer>
+    <p style="margin: 0;">© 2026 Chante' Johnson | Instructional Design &amp; Learning Experience Sample | <a href="https://cjohns4.github.io/ChanteJohnsonSite/Projects.html">Return to Main Portfolio</a></p>
+  </footer>
 
 </body>
 </html>
